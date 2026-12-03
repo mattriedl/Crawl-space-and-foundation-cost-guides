@@ -249,7 +249,7 @@ JOIST = dict(
     h1='Floor Joist Repair Cost',
     deck='Repairing floor joists typically costs <b>$1,000 to $10,000</b>, with a national average around <b>$5,000</b>. Sistering a damaged joist is far cheaper than replacing it.',
     facts=[('$5,000', 'national average'), ('$200–$1,000', 'sister one joist'), ('$500–$2,500', 'replace one joist')],
-    image=img('joist'), caption='Floor joists under a house', crumbs=[F, ('Floor joist repair cost', None)],
+    image=img('joist'), caption='Wooden floor joists seen from below in an old basement', crumbs=[F, ('Floor joist repair cost', None)],
     sections=[
         ('cost', 'Floor joist repair cost',
          f'<p>Ranges from {src(S_HG_JOIST, "HomeGuide")}:</p>'
