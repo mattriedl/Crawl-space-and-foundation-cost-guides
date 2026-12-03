@@ -250,7 +250,7 @@ MOLD = dict(
     h1='Crawl Space Mold Removal Cost',
     deck='Removing mold from a crawl space usually costs <b>$500 to $2,000</b>, at roughly <b>$10 to $25 per square foot</b> of affected area. Bigger outbreaks, or mold that has spread into ducts or the house, cost more.',
     facts=[('$500–$2,000', 'typical crawl space job'), ('$10–$25', 'per sq ft of mold'), ('10 sq ft', 'EPA threshold for DIY')],
-    image=img('mold'), caption='Mold growth on a surface', crumbs=[C, ('Mold removal cost', None)],
+    image=img('mold'), caption='Mold growing on an interior wall', crumbs=[C, ('Mold removal cost', None)],
     sections=[
         ('cost', 'Crawl space mold remediation cost',
          f'<p>{src(S_TOH_MOLD, "This Old House")} puts crawl space mold remediation at <b>$500 to $2,000</b>, with professional remediation of any location averaging about $2,300. '

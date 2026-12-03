@@ -56,7 +56,7 @@ MOLD = dict(
     h1='Mold Remediation Cost',
     deck='Professional mold remediation averages about <b>$2,300</b>, with most jobs between <b>$1,200 and $3,750</b>, or roughly <b>$10 to $25 per square foot</b> of affected area.',
     facts=[('$2,300', 'average'), ('$1,200–$3,750', 'typical range'), ('$10–$25', 'per sq ft')],
-    image=img('mold'), caption='Mold growth on a surface', crumbs=[M, ('Mold remediation cost', None)],
+    image=img('mold'), caption='Mold growing on an interior wall', crumbs=[M, ('Mold remediation cost', None)],
     sections=[
         ('by-location', 'Mold remediation cost by location',
          f'<p>From {src(S_TOH_MOLD, "This Old House")} (updated March 2026):</p>'

@@ -36,7 +36,7 @@ IMG = {
     'basement': 'NIST 0237 (5832370265).jpg',
     'sump': '2023-07-30 20 08 18 A newly-installed sump pump in the basement of a house along Aquetong Lane in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg',
     'drain': None,
-    'mold': None,
+    'mold': 'Mold on wall1.jpg',
     'dehumidifier': None,
     'excavation': None,
 }
