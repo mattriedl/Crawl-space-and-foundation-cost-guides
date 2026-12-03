@@ -15,7 +15,7 @@ REPAIR = dict(
     h1='Foundation Repair Cost',
     deck='Minor crack repairs cost <b>$250 to $800</b>, while fixing settling, sinking or bowed walls typically costs <b>$4,500 to $20,000</b>. What you pay depends on the cause, the repair method and your foundation type.',
     facts=[('$250–$800', 'minor crack repair'), ('$4,500–$20,000', 'settling or bowed walls'), ('$1,000–$1,600', 'per steel pier')],
-    image=img('foundation'), caption='A house foundation', crumbs=[F, ('Repair cost', None)],
+    image=img('foundation'), caption='Poured concrete foundation walls of a house during construction, coated for waterproofing', crumbs=[F, ('Repair cost', None)],
     sections=[
         ('by-problem', 'Foundation repair cost by problem',
          f'<p>Ranges from {src(S_HG_FOUND, "HomeGuide")}:</p>'
@@ -73,7 +73,7 @@ CRACK = dict(
     h1='Foundation Crack Repair Cost',
     deck='Repairing a single foundation crack with epoxy or polyurethane injection or crack stitching typically costs <b>$250 to $800</b>. The real question is whether the crack is cosmetic or a sign of movement that needs a bigger repair.',
     facts=[('$250–$800', 'per crack'), ('$250–$1,000', 'per crack, epoxy injection (Fixr)'), ('$4,500+', 'if the cause is settling')],
-    image=img('crack'), caption='A crack in a concrete or masonry wall', crumbs=[F, ('Crack repair cost', None)],
+    image=img('crack'), caption='Cracks in a building foundation, filled after ground subsidence', crumbs=[F, ('Crack repair cost', None)],
     sections=[
         ('cost', 'Crack repair cost',
          f'<p>{src(S_HG_FOUND, "HomeGuide")} puts crack repair by epoxy injection or crack stitching at <b>$250 to $800 per crack</b>. '
@@ -120,7 +120,7 @@ LEAK = dict(
     h1='Foundation Leak Repair Cost',
     deck='Stopping water coming through a foundation typically costs <b>$2,000 to $12,000</b>. A single leaking crack may be a few hundred dollars; persistent seepage usually needs drainage or exterior sealing.',
     facts=[('$2,000–$12,000', 'typical leak repair'), ('$250–$1,000', 'one leaking crack'), ('$40–$120', 'per linear ft, interior drain')],
-    image=img('basement'), caption='A basement foundation wall', crumbs=[F, ('Leak repair cost', None)],
+    image=img('basement'), caption='Basement walls with an exterior waterproofing coating before backfill', crumbs=[F, ('Leak repair cost', None)],
     sections=[
         ('cost', 'Foundation leak repair cost',
          f'<p>{src(S_HG_FOUND, "HomeGuide")} lists fixing foundation leaks at <b>$2,000 to $12,000</b>. Where your job lands depends on whether the water comes through one crack or along the whole wall.</p>'
@@ -165,7 +165,7 @@ SLAB = dict(
     h1='Concrete Slab Foundation Repair Cost',
     deck='Repairing a concrete slab foundation typically costs <b>$1,000 to $10,000</b>. Lifting a whole slab or piering under it can cost far more, so the method matters as much as the size.',
     facts=[('$1,000–$10,000', 'typical slab repair'), ('$3–$6', 'per sq ft, mudjacking'), ('$5–$25', 'per sq ft, foam jacking')],
-    image=img('slab'), caption='A concrete slab foundation', crumbs=[F, ('Slab repair cost', None)],
+    image=img('slab'), caption='Patched cracks along a concrete foundation after the ground beneath it settled', crumbs=[F, ('Slab repair cost', None)],
     sections=[
         ('cost', 'Slab foundation repair cost',
          f'<p>{src(S_HG_FOUND, "HomeGuide")} lists slab foundation repair at <b>$1,000 to $10,000</b>. Common repairs include sealing cracks, lifting sunken sections and installing piers under the slab&rsquo;s edges or interior.</p>'),
@@ -288,7 +288,7 @@ INSURANCE = dict(
     h1='Does Homeowners Insurance Cover Foundation Repair?',
     deck='Usually not. Standard homeowners policies generally pay for foundation damage only when a <b>covered peril causes sudden, accidental damage</b>. Settling, gradual cracking and long-term moisture are typically excluded.',
     facts=[('Covered', 'sudden damage from a covered peril'), ('Excluded', 'settling, wear and gradual leaks'), ('Separate', 'flood and earthquake policies')],
-    image=img('foundation'), caption='A house foundation', crumbs=[F, ('Insurance coverage', None)],
+    image=img('foundation'), caption='Poured concrete foundation walls of a house during construction', crumbs=[F, ('Insurance coverage', None)],
     sections=[
         ('rule', 'The general rule',
          f'<p>According to {src(S_NERD, "NerdWallet")}, home insurance generally pays for foundation repairs only when both of these apply: the cause is a covered peril, and the damage was sudden and accidental. '

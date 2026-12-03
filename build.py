@@ -37,7 +37,7 @@ LASTMOD = json.load(open(LASTMOD_FILE)) if os.path.exists(LASTMOD_FILE) else {}
 PAGE_DATES = {}
 
 IMAGES = json.load(open(os.path.join(ROOT, 'data', 'commons_images.json')))
-DEFAULT_IMAGE = 'hero'   # key in data/commons_images.json used for social cards
+DEFAULT_IMAGE = 'DOE weatherization services (677).jpg'   # key in data/commons_images.json used for social cards
 
 
 def e(s):

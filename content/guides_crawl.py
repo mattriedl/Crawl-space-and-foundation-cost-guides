@@ -97,7 +97,7 @@ BARRIER = dict(
     h1='Crawl Space Vapor Barrier Installation Cost',
     deck='Professional vapor barrier installation usually costs <b>$1,200 to $4,000</b>, roughly <b>$2 to $4 per square foot</b>. The liner itself is a small part of that; labor, prep and sealing are most of the price.',
     facts=[('$1,200–$4,000', 'typical installed cost'), ('$2–$4', 'per sq ft installed'), ('$0.30–$0.70', 'per sq ft, liner only')],
-    image=img('barrier'), caption='Plastic sheeting laid over the soil of a crawl space', crumbs=[C, ('Vapor barrier cost', None)],
+    image=img('barrier'), caption='Plastic sheeting laid over the soil of a crawl space during insulation work', crumbs=[C, ('Vapor barrier cost', None)],
     sections=[
         ('installed-cost', 'Installed vapor barrier cost',
          f'<p>{src(S_HG_ENCAP, "HomeGuide")} lists professional vapor barrier installation at <b>$1,200 to $4,000</b> and about <b>$2 to $4 per square foot</b> including installation. '
@@ -147,7 +147,7 @@ INSUL = dict(
     h1='Crawl Space Insulation Cost',
     deck='Insulating a crawl space typically costs <b>$500 to $3,700</b>, with a national average around <b>$1,800</b>. Installed prices run about <b>$1.00 to $4.50 per square foot</b> depending on material and whether you insulate the walls or the floor above.',
     facts=[('$1,800', 'national average'), ('$500–$3,700', 'typical range'), ('$1.00–$4.50', 'per sq ft installed')],
-    image=img('insulation'), caption='Insulation installed in a building', crumbs=[C, ('Insulation cost', None)],
+    image=img('insulation'), caption='A weatherization worker installing insulation in a crawl space lined with plastic sheeting', crumbs=[C, ('Insulation cost', None)],
     sections=[
         ('by-type', 'Cost by insulation type',
          f'<p>Prices below are from {src(S_HG_INSUL, "HomeGuide")}. Totals assume a 1,000 sq ft crawl space with 3-foot walls, so wall jobs cover far fewer square feet than subfloor jobs.</p>'

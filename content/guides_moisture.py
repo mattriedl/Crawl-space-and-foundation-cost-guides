@@ -11,7 +11,7 @@ WATERPROOF = dict(
     h1='Basement Waterproofing Cost',
     deck='Basement waterproofing averages about <b>$5,000</b>, with most projects between <b>$3,000 and $10,000</b>, or roughly $3 to $10 per square foot. Interior drainage is the most common fix; exterior work costs more but stops water at the wall.',
     facts=[('$5,000', 'national average'), ('$3,000–$10,000', 'typical range'), ('$3–$10', 'per sq ft')],
-    image=img('basement'), caption='A basement', crumbs=[M, ('Basement waterproofing cost', None)],
+    image=img('basement'), caption='New basement walls with an exterior waterproofing coating before backfill', crumbs=[M, ('Basement waterproofing cost', None)],
     sections=[
         ('by-method', 'Cost by waterproofing method',
          f'<p>From {src(S_FIXR_WP, "Fixr")} (updated February 2026):</p>'
@@ -99,7 +99,7 @@ SUMP = dict(
     h1='Sump Pump Replacement and Installation Cost',
     deck='Replacing an existing sump pump typically costs <b>$350 to $1,000</b>. A new installation with a pit averages about <b>$1,400</b>, with most jobs between $800 and $2,000.',
     facts=[('$350–$1,000', 'replace existing pump'), ('$1,400', 'average new install'), ('$150–$250', 'add battery backup')],
-    image=img('sump'), caption='A sump pump', crumbs=[M, ('Sump pump cost', None)],
+    image=img('sump'), caption='A newly installed submersible sump pump in a basement pit', crumbs=[M, ('Sump pump cost', None)],
     sections=[
         ('cost', 'Sump pump cost',
          f'<p>From {src(S_FIXR_SUMP, "Fixr")}:</p>'
