@@ -86,5 +86,109 @@
       "/crawl-space/encapsulation-cost/",
       "/foundation/insurance-coverage/"
     ]
+  },
+  {
+    "slug": "crawl-space-radon-mitigation",
+    "title": "Crawl Space Radon Mitigation: Methods, Costs and Testing",
+    "seo_title": "Crawl Space Radon Mitigation: Methods, Cost and Testing",
+    "h1": "Crawl Space Radon Mitigation: Methods, Costs and Testing",
+    "description": "Crawl space radon mitigation explained: how to test, the method the EPA rates most effective, what systems and encapsulation cost, and what to ask a contractor.",
+    "excerpt": "How to test a crawl space home for radon, why the EPA favors submembrane suction, what a system costs with and without encapsulation, and how to judge the quote.",
+    "deck": "EPA testing steps, the four crawl space methods compared, sourced cost tables with a worked example, and a checklist for reading a radon contractor's quote.",
+    "date": "2026-12-05",
+    "category": "Crawl spaces",
+    "keywords": [
+      "crawl space radon mitigation",
+      "radon in crawl space",
+      "crawl space radon",
+      "radon mitigation crawl space cost",
+      "radon mitigation cost",
+      "does crawl space encapsulation reduce radon",
+      "submembrane depressurization"
+    ],
+    "image": "Crawlspace under house.jpg",
+    "caption": "A crawl space with an old plastic ground cover and plumbing lines overhead",
+    "faq": [
+      [
+        "How much does radon mitigation cost in a crawl space?",
+        "Published surveys put a typical radon system at $1,200 to $2,000 (HomeGuide) or $781 to $1,257 (HomeAdvisor). If the crawl space also needs a new liner or full encapsulation, add HomeGuide&rsquo;s $3 to $7 per square foot for that work."
+      ],
+      [
+        "What is the best radon mitigation method for a crawl space?",
+        "The EPA calls submembrane suction the most effective method for crawl space homes when properly applied: a high-density plastic sheet over the soil, with a vent pipe and fan drawing radon from under it and venting it outdoors."
+      ],
+      [
+        "Does crawl space encapsulation reduce radon?",
+        "It can help, but a liner without suction is essentially sealing, and the EPA does not recommend sealing alone to reduce radon. Adding a suction pipe and fan under the liner turns it into a submembrane radon system."
+      ],
+      [
+        "Can I just open the crawl space vents to lower radon?",
+        "Ventilation may lower radon, but the EPA says natural ventilation should normally be regarded as only a temporary approach, and pipes may need insulating in cold climates. Retest with vents in their winter position if you rely on them."
+      ],
+      [
+        "Where should I put a radon test in a house with a crawl space?",
+        "The EPA says to place it in the lowest lived-in level, usually the main floor in a crawl space house, in a regularly used room that isn&rsquo;t a kitchen or bathroom, at least 20 inches above the floor."
+      ],
+      [
+        "Does homeowners insurance pay for radon mitigation?",
+        "Usually not. Jerry notes that most homeowners policies won&rsquo;t cover radon testing, removal or mitigation, because radon is a naturally occurring gas rather than a sudden accident. Check your own policy."
+      ],
+      [
+        "How much does a radon fan cost to run?",
+        "HomeGuide estimates about $70 to $80 a year in electricity; HomeAdvisor gives a wider $30 to $300 a year. Fans may need repair or replacement after 5 to 10 years."
+      ]
+    ],
+    "sources": [
+      [
+        "U.S. EPA: Consumer's Guide to Radon Reduction",
+        "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+      ],
+      [
+        "U.S. EPA: A Citizen's Guide to Radon",
+        "https://www.epa.gov/sites/default/files/2016-12/documents/2016_a_citizens_guide_to_radon.pdf"
+      ],
+      [
+        "U.S. EPA: Health risk of radon",
+        "https://www.epa.gov/radon/health-risk-radon"
+      ],
+      [
+        "U.S. EPA: How to find a qualified radon service provider",
+        "https://www.epa.gov/radon/how-can-you-find-qualified-radon-service-provider-your-area"
+      ],
+      [
+        "U.S. EPA: Prevent lung cancer by testing your home for radon (January 2025)",
+        "https://www.epa.gov/newsreleases/prevent-lung-cancer-testing-your-home-radon-0"
+      ],
+      [
+        "U.S. DOE Building America Solution Center: Vertical radon ventilation pipe",
+        "https://basc.pnnl.gov/resource-guides/vertical-radon-ventilation-pipe"
+      ],
+      [
+        "HomeGuide: How much does a radon mitigation system cost?",
+        "https://homeguide.com/costs/radon-mitigation-cost"
+      ],
+      [
+        "HomeAdvisor: Radon mitigation system cost (updated April 2024)",
+        "https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas"
+      ],
+      [
+        "Angi: How much does it cost to remove radon gas?",
+        "https://www.angi.com/articles/how-much-does-it-cost-remove-radon-gas.htm"
+      ],
+      [
+        "Green Building Advisor: Crawl space encapsulation and radon (Q&A)",
+        "https://greenbuildingadvisor.com/question/crawl-space-encapsulation-radon"
+      ],
+      [
+        "Jerry: Should you buy a home with a radon mitigation system?",
+        "https://getjerry.com/home-insurance/should-i-buy-a-house-with-radon-mitigation-system"
+      ]
+    ],
+    "related": [
+      "/crawl-space/encapsulation-cost/",
+      "/crawl-space/vented-vs-sealed/",
+      "/crawl-space/vapor-barrier-cost/",
+      "/blog/keep-crawl-space-pipes-from-freezing/"
+    ]
   }
 ]
