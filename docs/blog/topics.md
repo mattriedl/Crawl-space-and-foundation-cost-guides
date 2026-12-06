@@ -12,7 +12,6 @@ before writing (see WRITING-GUIDE.md section 0). Don't duplicate a cost guide.
 | Musty crawl space smell: what it means | crawl space smell | 110 | 0 | 17.02 | any |
 | Should crawl space vents be closed in winter? (check overlap with vented-vs-sealed guide first) | should crawl space vents be closed in winter | 210 | 0 | 6.66 | Oct-Nov |
 | Crawl space heaters: safe options and when not to use one (page one is mostly product listings: Amazon, Walmart, forums) | crawl space heater | 2,400 | 0 | 1.01 | Oct-Dec |
-| Signs you need foundation repair | signs of foundation problems | 1,300 | 16 | 19.41 | any |
 | How to read a foundation repair quote | foundation repair quote | 140 | 11 | 40.69 | any |
 | Is a crawl space a deal-breaker when buying a house? | buying a house with a crawl space | research | | | Feb-May |
 | Sump pump not working: troubleshooting before you replace | sump pump not working | 1,000 | 0 | 15.61 | Feb-April |
@@ -20,6 +19,8 @@ before writing (see WRITING-GUIDE.md section 0). Don't duplicate a cost guide.
 | Do I need a structural engineer for foundation cracks? | structural engineer foundation inspection cost | research | | | any |
 | Termites and wood rot in crawl spaces | crawl space wood rot | research | | | spring |
 | Radon mitigation cost (a full cost guide; links to the crawl space radon post) | radon mitigation cost | 2,400 | 0 | 11.84 | Dec-Feb |
+| Uneven or sagging floors: causes and repair options (link the signs post and joist guide) | uneven subfloor repair | 170 | 0 | 17.48 | any |
+| Selling a house with foundation problems: disclosure, inspections and repairs before listing (PAA on the signs SERP) | selling a house with foundation problems | research | | | Feb-May |
 
 ## Published
 
@@ -27,3 +28,4 @@ before writing (see WRITING-GUIDE.md section 0). Don't duplicate a cost guide.
 |---|---|---|
 | 2026-12-03 | [How to Keep Pipes From Freezing in a Crawl Space](/blog/keep-crawl-space-pipes-from-freezing/) | how to keep pipes from freezing in crawl space |
 | 2026-12-05 | [Crawl Space Radon Mitigation: Methods, Costs and Testing](/blog/crawl-space-radon-mitigation/) | crawl space radon mitigation |
+| 2026-12-06 | [Signs of Foundation Problems: What's Serious and What to Do](/blog/signs-of-foundation-problems/) | signs of foundation problems |

@@ -190,5 +190,98 @@
       "/crawl-space/vapor-barrier-cost/",
       "/blog/keep-crawl-space-pipes-from-freezing/"
     ]
+  },
+  {
+    "slug": "signs-of-foundation-problems",
+    "title": "Signs of Foundation Problems: What's Serious and What to Do",
+    "seo_title": "Signs of Foundation Problems: What's Serious, What It Costs",
+    "h1": "Signs of Foundation Problems: What's Serious and What to Do",
+    "description": "Signs of foundation problems inside, outside and in the crawl space, how to tell settling from damage, what each sign costs to fix and when to call an engineer.",
+    "excerpt": "The interior, exterior and crawl space warning signs of foundation trouble, how to tell normal settling from movement, and what each sign typically costs to fix.",
+    "deck": "A sign-by-sign guide with a settling-vs-damage checklist, sourced repair costs for each symptom, official drainage guidance and a 30-minute self-check.",
+    "date": "2026-12-06",
+    "category": "Foundations",
+    "keywords": [
+      "signs of foundation problems",
+      "bad foundation cracks",
+      "foundation damage",
+      "early signs of foundation problems",
+      "interior signs of foundation problems",
+      "exterior signs of foundation problems",
+      "normal settling vs foundation issues",
+      "signs of home foundation problems"
+    ],
+    "image": "Gable end with structural cracks and shoring, Julien Trekkerstraat, Sint-Stevens-Woluwe.jpg",
+    "caption": "A gable wall with long structural cracks running down from below a window, braced with steel beams",
+    "faq": [
+      [
+        "What are the first signs of foundation problems?",
+        "Usually new cracks in drywall near door and window corners, doors or windows that start to stick, and gaps opening at trim, cabinets or window frames. Outside, look for stair-step cracks in brick and water pooling against the foundation."
+      ],
+      [
+        "How do I tell normal settling from a foundation problem?",
+        "Thin vertical hairline cracks that stay the same are usually minor. Horizontal cracks, bowing walls, cracks that grow or where one side has shifted, and several signs in one area of the house are worth a professional assessment."
+      ],
+      [
+        "What foundation cracks are bad?",
+        "Horizontal cracks in basement or block walls, stair-step cracks in brick or block, cracks wider at one end, cracks that keep growing, and cracks where one side sits higher or further out than the other."
+      ],
+      [
+        "How much does it cost to have a foundation inspected?",
+        "HomeGuide puts a foundation inspection at a national average of about $550, typically $300 to $750. A structural engineer&rsquo;s report runs $500 to $3,000 in HomeGuide&rsquo;s repair guide."
+      ],
+      [
+        "Can foundation problems be caused by poor drainage?",
+        "Yes. Water pooling against the house and swings between wet and dry clay soil are common causes. The DOE Building America Solution Center calls for at least 6 inches of fall in the first 10 feet away from the house."
+      ],
+      [
+        "Does homeowners insurance cover foundation problems?",
+        "Usually not. NerdWallet says settling is treated as wear and tear, cracks usually aren&rsquo;t covered, and standard policies exclude floods and earthquakes. Sudden damage from a covered event such as a burst pipe may be covered."
+      ],
+      [
+        "What are the signs of foundation problems in a crawl space house?",
+        "Sagging or bouncy floors, leaning or sunken piers, crushed or stacked shims, rotted sills, beams or joists, and standing water or a musty smell under the house."
+      ]
+    ],
+    "sources": [
+      [
+        "Colorado Geological Survey: Home Landscaping and Maintenance on Swelling Soil (SP-14)",
+        "https://coloradogeologicalsurvey.org/wp-content/uploads/woocommerce_uploads/SP-14.pdf"
+      ],
+      [
+        "U.S. DOE Building America Solution Center: Patio slabs, walkways and driveways slope away from house",
+        "https://basc.pnnl.gov/resource-guides/patio-slabs-porch-slabs-walkways-and-driveways-slope-away-house"
+      ],
+      [
+        "Henrico County, Virginia: Lot grading and drainage brochure",
+        "https://henrico.gov/assets/Henrico-County-Lot-Grading-and-Drainage-Brochure.pdf"
+      ],
+      [
+        "HomeGuide: Foundation repair cost",
+        "https://homeguide.com:443/costs/foundation-repair-cost"
+      ],
+      [
+        "HomeGuide: Foundation inspection cost",
+        "https://www.homeguide.com/costs/foundation-inspection-cost"
+      ],
+      [
+        "HomeGuide: Pier and beam foundation repair cost",
+        "https://www.homeguide.com/costs/pier-and-beam-foundation-repair-cost"
+      ],
+      [
+        "This Old House: Signs of a bad foundation",
+        "https://www.thisoldhouse.com/foundations/reviews/bad-foundation-signs"
+      ],
+      [
+        "NerdWallet: Does homeowners insurance cover foundation issues?",
+        "https://www.nerdwallet.com/article/insurance/does-home-insurance-cover-foundation-repair"
+      ]
+    ],
+    "related": [
+      "/foundation/repair-cost/",
+      "/foundation/crack-repair-cost/",
+      "/foundation/pier-and-beam-repair-cost/",
+      "/calculators/foundation-repair-cost-calculator/"
+    ]
   }
 ]
