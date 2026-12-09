@@ -138,5 +138,25 @@
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Gable_end_with_structural_cracks_and_shoring%2C_Julien_Trekkerstraat%2C_Sint-Stevens-Woluwe.jpg/1280px-Gable_end_with_structural_cracks_and_shoring%2C_Julien_Trekkerstraat%2C_Sint-Stevens-Woluwe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "House Mouse Droppings (10069590893).jpg": {
+  "src": "/assets/img/house-mouse-droppings-10069590893.webp",
+  "w": 1100,
+  "h": 825,
+  "page": "https://commons.wikimedia.org/wiki/File:House_Mouse_Droppings_(10069590893).jpg",
+  "artist": "NY State IPM Program  at Cornell University from New York, USA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/House_Mouse_Droppings_%2810069590893%29.jpg/1280px-House_Mouse_Droppings_%2810069590893%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "Hygrometer-Thermometer.JPG": {
+  "src": "/assets/img/hygrometer-thermometer.webp",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Hygrometer-Thermometer.JPG",
+  "artist": "Pogrebnoj-Alexandroff",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Hygrometer-Thermometer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  }
 }

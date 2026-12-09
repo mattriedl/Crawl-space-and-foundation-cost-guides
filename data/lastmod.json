@@ -1,19 +1,23 @@
 {
  "/": {
-  "hash": "e32fd59ba40849be35b790c8e4ab46d4c2df4e42",
-  "date": "2026-12-06"
+  "hash": "eae7e318d33c5241b0ac0c17903bec901db5ff70",
+  "date": "2026-12-09"
  },
  "/about/": {
   "hash": "25f6775056d958c5412d38cbc0256146046dd9f6",
   "date": "2026-12-03"
  },
  "/blog/": {
-  "hash": "453072cbe56508d0c3a77c9e9bbc26970e3238d3",
-  "date": "2026-12-06"
+  "hash": "8688496da240fe2df13af2e834447737ed7c1e31",
+  "date": "2026-12-09"
  },
  "/blog/crawl-space-radon-mitigation/": {
   "hash": "c1bc3836849b55833ee56b3b11439991a659f80e",
   "date": "2026-12-05"
+ },
+ "/blog/crawl-space-smell/": {
+  "hash": "77869bdcc08ea5d961b4994718689ce22dfb3373",
+  "date": "2026-12-09"
  },
  "/blog/keep-crawl-space-pipes-from-freezing/": {
   "hash": "66caf7047217677209c68f7b2c4609bfd0e4046b",

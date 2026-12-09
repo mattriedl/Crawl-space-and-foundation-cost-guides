@@ -283,5 +283,115 @@
       "/foundation/pier-and-beam-repair-cost/",
       "/calculators/foundation-repair-cost-calculator/"
     ]
+  },
+  {
+    "slug": "crawl-space-smell",
+    "title": "Crawl Space Smell: What Each Odor Means and How to Fix It",
+    "seo_title": "Musty Smell From Crawl Space? Causes, Safety and Fix Costs",
+    "h1": "Crawl Space Smell: What Each Odor Means and How to Fix It",
+    "description": "A musty smell from crawl space air usually means moisture and mold. Identify the odor, know when it's a gas or sewer danger, and see what each fix costs.",
+    "excerpt": "Musty, rotten eggs, sewage or ammonia: what each crawl space smell means, what to do first, and what the fixes cost, from a vapor barrier to encapsulation.",
+    "deck": "How to tell a moisture problem from a gas leak, sewer line or rodents, the official safety steps for each, and sourced costs for the fixes.",
+    "date": "2026-12-09",
+    "category": "Crawl spaces",
+    "keywords": [
+      "musty smell from crawl space",
+      "crawl space smell",
+      "how to get rid of musty smell in crawl space",
+      "how to stop smell from crawl space in house",
+      "how to get rid of crawl space smell",
+      "crawl space smell in house",
+      "why does my crawl space smell musty",
+      "crawl space smells like sewage",
+      "crawl space smell after encapsulation"
+    ],
+    "image": "DOE weatherization services (677).jpg",
+    "caption": "A worker wearing a respirator works on insulation in a crawl space with a plastic ground cover",
+    "faq": [
+      [
+        "What does a musty smell in a crawl space mean?",
+        "Almost always moisture. Exposed soil, humid outdoor air through vents, water leaking in or a plumbing leak keep materials damp enough for mold and mildew to grow. The EPA notes that a moldy smell with no visible source can mean hidden mold."
+      ],
+      [
+        "Is a crawl space smell dangerous?",
+        "It can be. A rotten egg or skunk-like smell may be a natural gas leak: leave the house and call 911 or the gas company from outside. Sewer gas can cause headaches, dizziness and nausea at high levels. Mold and rodent droppings carry health risks too, so don&rsquo;t ignore any of them."
+      ],
+      [
+        "How do I get rid of a musty smell in my crawl space?",
+        "Find and stop the moisture, remove wet debris and insulation, clean up mold, cover the soil with a sealed vapor barrier, and keep relative humidity below 60% (ideally 30 to 50%, per the EPA), with a dehumidifier or encapsulation if needed. Odor sprays only mask it."
+      ],
+      [
+        "Why can I smell my crawl space inside the house?",
+        "Warm air rising through the house creates negative pressure low down, which draws crawl space air up through gaps around pipes, wires and ducts. Leaky return ducts in the crawl space can pull it straight into the HVAC system."
+      ],
+      [
+        "Why does my encapsulated crawl space still smell?",
+        "Common reasons are no working drying method (the code requires an exhaust fan or conditioned air supply), mold sealed in rather than removed, water above or below the liner, gaps in the seal, or new foam and adhesives still curing. Call the installer first if the work is under warranty."
+      ],
+      [
+        "Does homeowners insurance cover a smelly or moldy crawl space?",
+        "Usually not. Many policies cover mold only when it results from a covered sudden event such as a burst pipe, and generally exclude gradual leaks, seepage and groundwater. Check your policy and report sudden leaks promptly."
+      ],
+      [
+        "How much does it cost to fix a crawl space smell?",
+        "It depends on the cause: a hygrometer to measure humidity costs about $10 to $50 (EPA), sealing vents and gaps $150 to $450 and minor rodent removal $180 to $610, up to $1,200 to $4,000 for a vapor barrier and $3,000 to $15,000 for full encapsulation, according to HomeGuide and HomeAdvisor."
+      ]
+    ],
+    "sources": [
+      [
+        "U.S. EPA: A Brief Guide to Mold, Moisture, and Your Home",
+        "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+      ],
+      [
+        "U.S. PHMSA: Pipeline leak recognition and what to do",
+        "https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do"
+      ],
+      [
+        "Virginia Department of Health: Frequently asked questions about sewer gas",
+        "https://vdh.virginia.gov/environmental-epidemiology/fact-sheets-for-public-health/frequently-asked-questions-about-sewer-gas"
+      ],
+      [
+        "CDC: How to clean up after rodents",
+        "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html"
+      ],
+      [
+        "U.S. DOE Building America Solution Center: Building science introduction, air flow",
+        "https://basc.pnnl.gov/information/building-science-introduction-air-flow"
+      ],
+      [
+        "U.S. DOE Building America Solution Center: Unvented, insulated crawlspaces",
+        "https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces"
+      ],
+      [
+        "U.S. DOE: Building America case study, sealed crawl spaces",
+        "https://www.energy.gov/eere/buildings/articles/building-america-technology-solutions-case-study-sealed-crawled-spaces"
+      ],
+      [
+        "Washington State Office of the Insurance Commissioner: Leaks, water damage and mold",
+        "https://www.insurance.wa.gov/insurance-resources/home-insurance/how-home-insurance-works/leaks-water-damage-and-mold"
+      ],
+      [
+        "HomeGuide: Crawl space encapsulation cost",
+        "https://homeguide.com/costs/crawl-space-encapsulation-cost"
+      ],
+      [
+        "HomeGuide: Sewer camera inspection cost",
+        "https://homeguide.com/costs/sewer-camera-inspection-cost"
+      ],
+      [
+        "HomeAdvisor: Crawl space repair cost",
+        "https://www.homeadvisor.com/cost/foundations/crawl-space-repair-and-clean"
+      ],
+      [
+        "This Old House: Mold remediation cost (updated March 2026)",
+        "https://www.thisoldhouse.com/foundations/mold-remediation-cost"
+      ]
+    ],
+    "related": [
+      "/crawl-space/mold-removal-cost/",
+      "/crawl-space/encapsulation-cost/",
+      "/crawl-space/dehumidifier-cost/",
+      "/blog/crawl-space-radon-mitigation/"
+    ]
   }
 ]
