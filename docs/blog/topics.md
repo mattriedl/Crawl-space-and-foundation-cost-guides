@@ -15,14 +15,16 @@ before writing (see WRITING-GUIDE.md section 0). Don't duplicate a cost guide.
 | Is a crawl space a deal-breaker when buying a house? | buying a house with a crawl space | research | | | Feb-May |
 | Sump pump not working: troubleshooting before you replace | sump pump not working | 1,000 | 0 | 15.61 | Feb-April |
 | Basement leaks after heavy rain | basement leaking after heavy rain | research | | | March-May |
-| Do I need a structural engineer for foundation cracks? | structural engineer foundation inspection cost | research | | | any |
 | Termites and wood rot in crawl spaces | crawl space wood rot | research | | | spring |
 | Radon mitigation cost (a full cost guide; links to the crawl space radon post) | radon mitigation cost | 2,400 | 0 | 11.84 | Dec-Feb |
 | Uneven or sagging floors: causes and repair options (link the signs post and joist guide) | uneven subfloor repair | 170 | 0 | 17.48 | any |
-| Selling a house with foundation problems: disclosure, inspections and repairs before listing (PAA on the signs SERP) | selling a house with foundation problems | research | | | Feb-May |
+| Selling a house with foundation problems: disclosure, inspections and repairs before listing (PAA on the signs SERP; link the engineer inspection post) | selling a house with foundation problems | 90 | 1 | 26.89 | Feb-May |
 | White mold in a crawl space: what it is and what to do (link the smell post and mold guide) | white mold in crawl space | 390 | 0 | 12.74 | any |
 | Fungus in a crawl space (check overlap with the white mold idea) | fungus in crawl space | 320 | 0 | 11.02 | any |
 | Signs of rodents in a crawl space and safe cleanup | signs of rats in house | 720 | 14 | 2.73 | fall-winter |
+| (alt. primary for the rodents idea: rats in crawl space) | rats in crawl space | 210 | 0 | 8.41 | fall-winter |
+| Efflorescence on crawl space and basement walls: what the white deposits mean (fits with the white mold idea) | efflorescence in crawl space | 90 | 0 | 7.90 | Feb-April |
+| Mold on floor joists in a crawl space (check overlap with white mold idea and mold removal guide) | mold on floor joists in crawl space | 110 | 0 | 5.13 | any |
 
 ## Published
 
@@ -32,3 +34,4 @@ before writing (see WRITING-GUIDE.md section 0). Don't duplicate a cost guide.
 | 2026-12-05 | [Crawl Space Radon Mitigation: Methods, Costs and Testing](/blog/crawl-space-radon-mitigation/) | crawl space radon mitigation |
 | 2026-12-06 | [Signs of Foundation Problems: What's Serious and What to Do](/blog/signs-of-foundation-problems/) | signs of foundation problems |
 | 2026-12-09 | [Crawl Space Smell: What Each Odor Means and How to Fix It](/blog/crawl-space-smell/) | musty smell from crawl space |
+| 2026-12-13 | [Structural Engineer Foundation Inspection: Cost, When You Need One and What You Get](/blog/structural-engineer-foundation-inspection/) | structural engineer foundation inspection |

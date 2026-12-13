@@ -158,5 +158,25 @@
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
   "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Hygrometer-Thermometer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "LaserFlooring1.jpg": {
+  "src": "/assets/img/laserflooring1.webp",
+  "w": 1100,
+  "h": 919,
+  "page": "https://commons.wikimedia.org/wiki/File:LaserFlooring1.jpg",
+  "artist": "Etan J. Tal",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/LaserFlooring1.jpg/1280px-LaserFlooring1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "Wall crack monitor, The Great Oak, Llanidloes.jpg": {
+  "src": "/assets/img/wall-crack-monitor-the-great-oak-llanidloes.webp",
+  "w": 1100,
+  "h": 825,
+  "page": "https://commons.wikimedia.org/wiki/File:Wall_crack_monitor,_The_Great_Oak,_Llanidloes.jpg",
+  "artist": "Andy Dingley",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wall_crack_monitor%2C_The_Great_Oak%2C_Llanidloes.jpg/1280px-Wall_crack_monitor%2C_The_Great_Oak%2C_Llanidloes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  }
 }
